@@ -215,11 +215,11 @@ async function change(fn,label){
       if((r.status===409||r.status===422)&&n===0)continue;
       throw r.status;
     }
-  }catch(e){say(e===401||e===403?'Jeton refusé ou sans droit d\'écriture sur le dépôt.':'Enregistrement impossible ('+e+'). Réessaie dans un moment.',true)}
+  }catch(e){say(e===401?'Jeton refusé (expiré ou mal copié).':e===403?'Le jeton peut lire le dépôt mais pas écrire : mets Contents sur « Read and write » dans ses réglages GitHub.':'Enregistrement impossible ('+e+'). Réessaie dans un moment.',true)}
   busy=false;render();
 }
 const byId=(d,id)=>(d.items||[]).find(i=>i.id===id);
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.a!=='date')return;const id=t.dataset.id,v=t.value||'',it=byId(doc,id);if(!it||(it.removeOn||'')===v)return;
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.a!=='date')return;const id=t.dataset.id,v=t.value||'',it=byId(doc,id);if(!it||(it.removeOn||'')===v)return;if(v&&v.slice(0,4)<'2025')return;
   change(d=>{const x=byId(d,id);if(x){x.removeOn=v;x.notified=''}},'Date de retrait : '+(it.title||id).slice(0,60))});
 document.addEventListener('click',e=>{
   const k=e.target.closest('.kpi');if(k){filter=k.dataset.f;$('#f').value=filter;render();return}
