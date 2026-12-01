@@ -1,3 +1,215 @@
 {
- "reports": []
+ "reports": [
+  {
+   "date": "2026-12-01",
+   "summary": "Premier contrôle : 50 contenus relus, 6 obsolètes (Covid, saisons 2020-2021 et 2024/2025, sessions de juin 2024, page de test) et 33 à vérifier, dont des mobiles personnels sur « Présentation IR2F ».",
+   "scanned": 50,
+   "obsolete": [
+    {
+     "title": "Gestion administrative",
+     "url": "https://lmffc.fr/gestion-administrative/",
+     "why": "Le bloc « Crise Sanitaire – Covid 19 – Informations Pratiques » est toujours affiché (« dans ce contexte inédit lié au Covid 19 »)."
+    },
+    {
+     "title": "Fiches de poste des bénévoles",
+     "url": "https://lmffc.fr/gestion-administrative/le-benevolat/fiches-de-poste-des-benevoles/",
+     "why": "La fiche « Le responsable Covid » (« fiche de poste type du référent Covid », PDF de 2021/10) est toujours proposée."
+    },
+    {
+     "title": "Test formulaire",
+     "url": "https://lmffc.fr/test-formulaire/",
+     "why": "Page de test publique : texte d'exemple « I am text block. Click edit button… » et message « Erreur : Formulaire de contact non trouvé ! »."
+    },
+    {
+     "title": "Option Prélèvement (clubs régionaux)",
+     "url": "https://lmffc.fr/gestion-financiere/guide-financiers/prelevements-footclubs-clubs-regionaux/",
+     "why": "Saison terminée présentée comme actuelle : « Dans le cadre de la saison 2024/2025 », formulaire « pour la saison 2024/2025 »."
+    },
+    {
+     "title": "Les modifications des lois du jeu",
+     "url": "https://lmffc.fr/gestion-sportive/larbitrage/les-modifications-des-lois-du-jeu/",
+     "why": "Les modifications les plus récentes sont « Modifications 2020-2021 » et l'intro indique « pour la saison , » sans année."
+    },
+    {
+     "title": "Formation éducateurs",
+     "url": "https://lmffc.fr/formation-educateurs/",
+     "why": "Seules sessions affichées : « Lundi 3 juin 2024 » et « Lundi 17 juin 2024 » en visioconférence, toutes deux passées."
+    }
+   ],
+   "verify": [
+    {
+     "title": "Trophées Fondaction : inscriptions en cours !",
+     "url": "https://lmffc.fr/2026/11/03/trophee-philippe-seguin-2027/",
+     "why": "Échéance dans 6 jours : « Dépôt des candidatures du 22 septembre 2026 au 7 décembre 2026 »."
+    },
+    {
+     "title": "Toutes Foot 2027 : la 5e édition est lancée",
+     "url": "https://lmffc.fr/2026/10/30/toutes-foot-2027/",
+     "why": "Échéance dans 14 jours : « jusqu'au 15 décembre 2026 pour déclarer leur engagement sur Footclubs »."
+    },
+    {
+     "title": "Appel à candidatures ouvert (Tournois Engagés 2026-2027)",
+     "url": "https://lmffc.fr/2026/11/30/tournois-engages-appel-candidatures-2026-2027/",
+     "why": "Échéance dans 15 jours : « jusqu'au mercredi 16 décembre 2026 pour candidater »."
+    },
+    {
+     "title": "Téléthon Foot 2026 : mobilisons-nous pour dribler les maladies rares",
+     "url": "https://lmffc.fr/2026/11/10/telethonfoot-2026-mobilisons-nous/",
+     "why": "Le webinaire « jeudi 12 novembre 2026, de 18h à 19h » est passé mais le bouton « Je m'inscris au webinaire » reste affiché."
+    },
+    {
+     "title": "Championnat Futnet : inscriptions ouvertes !",
+     "url": "https://lmffc.fr/2026/11/03/championnat-futnet-inscriptions-ouvertes/",
+     "why": "Journées du « 31 octobre 2026 » et du « 28 novembre 2026 (lieu à fixer) » passées, aucune date de clôture des inscriptions."
+    },
+    {
+     "title": "TOUCHEZ 300€ POUR ECONeauMISER ! (HydroMatch)",
+     "url": "https://lmffc.fr/2026/11/23/hydromatch/",
+     "why": "Un mobile (06) et une adresse gmail visibles en « ligne d'assistance », lien youtu.be, et le titre « 300€ » est conditionné dans le texte à une installation prise en charge par le club."
+    },
+    {
+     "title": "Nouvelle formation « CRAV » : ouverture des inscriptions",
+     "url": "https://lmffc.fr/2026/11/12/formation-crav/",
+     "why": "« Tarif : 972 € TTC » et dates (« lundi 25 janvier ») sans année ; « 8 jours » annoncés pour 1 + 3 + 3 + 2 jours listés."
+    },
+    {
+     "title": "FFF : aide au carburant pour les clubs !",
+     "url": "https://lmffc.fr/2026/10/30/aide-au-carburant-pour-les-clubs/",
+     "why": "Barème « aide de 100€ » à « 500€ » selon les licenciés et « Réuni le jeudi 15 octobre » sans année écrite dans le texte."
+    },
+    {
+     "title": "Soutiens ton club : financez vos projets grâce au mécénat",
+     "url": "https://lmffc.fr/2026/10/30/soutiens-ton-club/",
+     "why": "Taux de réduction (66 %, 60 %) et frais (5 %, 10 %) sans année ; mention « Né pendant la crise sanitaire »."
+    },
+    {
+     "title": "Présentation IR2F",
+     "url": "https://lmffc.fr/presentation-ir2f/",
+     "why": "Section « Vos interlocuteurs Pédagogiques » : 5 mobiles personnels (06) et 5 adresses nominatives visibles."
+    },
+    {
+     "title": "Contacts IR2F",
+     "url": "https://lmffc.fr/contacts-ir2f/",
+     "why": "Une adresse nominative visible (IEFF) ; « District DU VAR » et « District Grand Vaucluse » affichent la même adresse « 9000F Route de Bel Air, 84140 Avignon »."
+    },
+    {
+     "title": "Formations IR2F (Tout Terrain 2026/2027)",
+     "url": "https://lmffc.fr/les-formations/",
+     "why": "21 sessions déjà passées (du 07/11 au 28/11/2026) sont encore listées ; prochaines sessions le 08/12 et le 19/12/2026."
+    },
+    {
+     "title": "L'assurance HELMETT SPORT",
+     "url": "https://lmffc.fr/gestion-administrative/lassurance/lassurance-helmett-sport/",
+     "why": "Plafonds sans année dans le texte (« Frais dentaires, dans la limite de 500€ par accident ») ; seuls les PDF liés portent « 2026-2027 »."
+    },
+    {
+     "title": "Les compétitions",
+     "url": "https://lmffc.fr/gestion-sportive/les-competitions/",
+     "why": "Le bloc Architecture des championnats de jeunes cite « la saison blanche liée au COVID-19 » et « la réforme adoptée en 2019 »."
+    },
+    {
+     "title": "L'arbitrage",
+     "url": "https://lmffc.fr/gestion-sportive/larbitrage/",
+     "why": "Carte lois du jeu : « pour la saison , en vigueur depuis le 1er Juillet », année absente."
+    },
+    {
+     "title": "Page d'exemple",
+     "url": "https://lmffc.fr/page-d-exemple/",
+     "why": "L'URL « page-d-exemple » (sitemap, lastmod 2019-09-20) affiche le contenu de l'accueil ; redirection non confirmée."
+    },
+    {
+     "title": "Agenda",
+     "url": "https://lmffc.fr/agenda/",
+     "why": "« Aucun événement de prévu » et calendrier affiché sur « septembre 2026 » ; lastmod 2019-10-07."
+    },
+    {
+     "title": "Members",
+     "url": "https://lmffc.fr/members/",
+     "why": "Page vide (titre « Members » seul, en anglais), lastmod 2019-11-29, aucune date dans le texte."
+    },
+    {
+     "title": "My account",
+     "url": "https://lmffc.fr/my-account/",
+     "why": "L'URL affiche le contenu de l'accueil (titre « Accueil - LMF FC »), lastmod 2019-11-29 : contradiction titre/contenu."
+    },
+    {
+     "title": "User",
+     "url": "https://lmffc.fr/user/",
+     "why": "L'URL affiche le contenu de l'accueil (titre « Accueil - LMF FC »), lastmod 2019-11-29 : contradiction titre/contenu."
+    },
+    {
+     "title": "Mon compte",
+     "url": "https://lmffc.fr/mon-compte/",
+     "why": "L'URL affiche le contenu de l'accueil (titre « Accueil - LMF FC »), lastmod 2019-12-02 : contradiction titre/contenu."
+    },
+    {
+     "title": "Documents Joueur",
+     "url": "https://lmffc.fr/documents-joueur/",
+     "why": "Le titre annonce des documents, la page n'affiche qu'un lien « Mes contacts utiles » ; lastmod 2019-12-11."
+    },
+    {
+     "title": "Documents Arbitre",
+     "url": "https://lmffc.fr/documents-arbitre/",
+     "why": "Le titre annonce des documents, la page n'affiche qu'un lien « Mes contacts utiles » ; lastmod 2019-12-11."
+    },
+    {
+     "title": "Documents Membre du bureau",
+     "url": "https://lmffc.fr/documents-membre-du-bureau/",
+     "why": "Le titre annonce des documents, la page n'affiche qu'un lien « Mes contacts utiles » ; lastmod 2019-12-11."
+    },
+    {
+     "title": "Documents Dirigeant",
+     "url": "https://lmffc.fr/documents-dirigeant/",
+     "why": "Le titre annonce des documents, la page n'affiche qu'un lien « Mes contacts utiles » ; lastmod 2020-02-26."
+    },
+    {
+     "title": "Bonjour Dirigeant",
+     "url": "https://lmffc.fr/bonjour-dirigeant/",
+     "why": "Lastmod 2020-06-05 sans date dans le texte ; le lien « La procédure de dématérialisation » pointe vers une image DEMAT.png de 2020 en http."
+    },
+    {
+     "title": "Gestion sportive",
+     "url": "https://lmffc.fr/gestion-sportive/",
+     "why": "Page quasi vide (titre et logos seuls), lastmod 2019-12-16, aucune date dans le texte."
+    },
+    {
+     "title": "Gestion financière",
+     "url": "https://lmffc.fr/gestion-financiere/",
+     "why": "Page quasi vide (titre et image seuls), lastmod 2019-12-16, aucune date dans le texte."
+    },
+    {
+     "title": "Les Ressources Financières",
+     "url": "https://lmffc.fr/gestion-financiere/les-ressources-financieres/",
+     "why": "Lastmod 2019-10-24, aucune date dans le texte (sommaire FAFA, Pass'sport, subventions…)."
+    },
+    {
+     "title": "La Direction Technique",
+     "url": "https://lmffc.fr/gestion-sportive/la-direction-technique/",
+     "why": "Lastmod 2019-10-24, aucune date dans le texte."
+    },
+    {
+     "title": "Les licences",
+     "url": "https://lmffc.fr/gestion-administrative/les-licences/",
+     "why": "Lastmod 2019-11-04, aucune date dans le texte (sommaire de 4 cartes)."
+    },
+    {
+     "title": "L'assurance",
+     "url": "https://lmffc.fr/gestion-administrative/lassurance/",
+     "why": "Lastmod 2019-11-04, aucune date dans le texte ; « a souscrit un contrat d'assurance auprès d'un nouvel assureur » sans date d'effet."
+    },
+    {
+     "title": "Guides Financiers",
+     "url": "https://lmffc.fr/gestion-financiere/guide-financiers/",
+     "why": "Lastmod 2019-11-21, aucune date dans le texte (sommaire de 5 cartes)."
+    }
+   ],
+   "reco": [
+    "Retirer les 5 mobiles et 5 mails nominatifs de « Présentation IR2F » et l'adresse nominative de « Contacts IR2F », remplacer par l'adresse générale IR2F ; corriger au passage l'adresse « 9000F » dupliquée Var / Grand Vaucluse.",
+    "Soumettre au responsable la dépublication des pages héritées sans contenu utile : test-formulaire (texte d'exemple), page-d-exemple, members, my-account, user, mon-compte et les 4 pages « Documents » vides.",
+    "Supprimer les restes Covid : bloc « Crise Sanitaire – Covid 19 » de « Gestion administrative » et fiche « référent Covid » des fiches de poste bénévoles.",
+    "Mettre à jour avant le prochain appel : « Option Prélèvement » (saison 2024/2025), « Lois du jeu » (2020-2021, année vide aussi sur la page Arbitrage) et les sessions de juin 2024 de « Formation éducateurs ».",
+    "Relayer cette semaine les échéances proches (Trophées Fondaction le 7/12, Toutes Foot le 15/12, Tournois Engagés le 16/12) et retirer le bouton d'inscription au webinaire Téléthon du 12/11 ainsi que les journées Futnet passées."
+   ]
+  }
+ ]
 }
