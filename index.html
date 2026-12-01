@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Suivi des contenus LMF FC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#211f1c);--ink:light-dark(#141210,#ece8e2);
+--mute:light-dark(#5d5850,#a39d94);--line:light-dark(#d2cdc5,#3a3631);--brick:light-dark(#c8371e,#ff6a4d);
+--warn:light-dark(#9a5b00,#f2b04a);--ok:light-dark(#2f6b3a,#7cc88a);--soft:light-dark(#f3f1ed,#2a2724)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.6vw,48px);line-height:1.05;margin:0 0 10px;text-wrap:balance;font-weight:700}
+h2{font-size:26px;line-height:1.1;margin:0 0 6px}h3{font-size:17px;margin:0 0 10px}
+.lead{color:var(--mute);max-width:62ch;margin:0}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:end}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.kpi{background:var(--panel);padding:14px 14px 12px;text-align:left;border:0;font:inherit;color:inherit;cursor:pointer;min-height:44px}
+.kpi b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--mute)}.kpi.hot b{color:var(--brick)}.kpi.on{outline:2px solid var(--ink);outline-offset:-2px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 12px}
+.bar input[type=search]{flex:1 1 220px}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 10px;min-height:44px}
+button{font:inherit;min-height:44px;border-radius:6px;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}
+.btn{background:var(--ink);color:var(--bg);border:0;padding:0 16px;font-weight:500}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);padding:0 12px}
+.mini{min-height:36px;font-size:14px;padding:0 10px}
+:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.sheet{background:var(--panel);border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse}
+th{font-size:13px;font-weight:500;color:var(--mute);text-align:left;padding:10px 14px;border-bottom:2px solid var(--ink)}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td a,.col a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}
+.t{font-weight:500}.sub{font-size:13px;color:var(--mute)}
+.when{white-space:nowrap;font-variant-numeric:tabular-nums}
+.big{font-size:20px;font-weight:700;white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:2px 8px;border-radius:99px;white-space:nowrap;border:1px solid currentColor}
+.s-late,.s-today{color:var(--brick)}.s-soon{color:var(--warn)}.s-plan{color:var(--ink)}.s-none{color:var(--mute)}.s-gone{color:var(--ok)}
+.sugg{margin-top:6px;font-size:13px;background:var(--soft);padding:6px 8px;border-radius:6px}
+.acts{display:flex;flex-wrap:wrap;gap:6px}
+.empty{padding:28px 16px;color:var(--mute);text-align:center}
+.msg{font-size:14px;margin:8px 0 0;min-height:1.4em}.msg.err{color:var(--brick)}
+.panel{background:var(--panel);border:1px solid var(--line);padding:14px 16px;margin-top:14px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding-top:10px}
+.form label{font-size:13px;color:var(--mute);display:grid;gap:4px}
+.rep{border-top:1px solid var(--line);background:var(--panel)}
+.rephead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end;margin-bottom:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.col ul{list-style:none;margin:0;padding:0}.col li{padding:10px 0;border-top:1px solid var(--line)}
+.col h3 b{font-variant-numeric:tabular-nums;margin-right:6px}.c-obs h3 b{color:var(--brick)}.c-ver h3 b{color:var(--warn)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:15px;color:var(--mute)}
+.how b{color:var(--ink);display:block;margin-bottom:4px}
+.foot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:28px;font-size:13px;color:var(--mute)}
+@media(max-width:860px){.top,.cols,.how{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(8em + 14px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-size:13px;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>Registre des contenus lmffc.fr</h1>
+    <p class="lead">Les articles et pages en ligne, avec leur date de retrait prévue. Mis à jour par le Pôle Marque de la Ligue Méditerranée de Football.</p>
+  </div>
+  <div class="kpis">
+    <button class="kpi hot" data-f="late"><b id="k-late">–</b><span>À retirer ou en retard</span></button>
+    <button class="kpi" data-f="soon"><b id="k-soon">–</b><span>Dans les 7 jours</span></button>
+    <button class="kpi" data-f="none"><b id="k-none">–</b><span>Sans date de retrait</span></button>
+    <button class="kpi" data-f="all"><b id="k-all">–</b><span>Contenus en ligne</span></button>
+  </div>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+  <div class="bar">
+    <input type="search" id="q" placeholder="Rechercher un titre" aria-label="Rechercher un titre">
+    <select id="f" aria-label="Filtrer">
+      <option value="all">Tous les contenus en ligne</option>
+      <option value="late">À retirer ou en retard</option>
+      <option value="soon">Dans les 7 jours</option>
+      <option value="none">Sans date de retrait</option>
+      <option value="gone">Déjà retirés</option>
+    </select>
+  </div>
+  <div class="sheet">
+    <table class="stack">
+      <thead><tr><th>Contenu</th><th>Publié le</th><th>Retrait prévu</th><th>État</th><th class="ed" hidden>Actions</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="5" class="empty">Chargement du registre…</td></tr></tbody>
+    </table>
+  </div>
+  <p class="msg" id="msg" role="status"></p>
+
+  <div class="panel ed" id="addbox" hidden>
+    <b>Ajouter un contenu à suivre</b> <span class="sub">(page, document, article publié ailleurs)</span>
+    <form id="addf" class="form">
+      <label>Titre<input name="title" required maxlength="200"></label>
+      <label>Adresse (https://…)<input name="url" type="url" required placeholder="https://lmffc.fr/…"></label>
+      <label>Type<select name="type"><option value="page">Page</option><option value="article">Article</option><option value="autre">Autre</option></select></label>
+      <label>Date de retrait<input name="removeOn" type="date"></label>
+      <label style="grid-column:1/-1">Note<input name="note" maxlength="300" placeholder="Ex. fin des inscriptions"></label>
+      <div><button class="btn" type="submit">Ajouter</button></div>
+    </form>
+  </div>
+</div></main>
+
+<section class="band rep" id="repband"><div class="wrap">
+  <div class="rephead">
+    <div><h2 id="rt">Dernier contrôle des contenus</h2><p class="lead" id="rs">Aucun rapport pour l'instant. Le premier contrôle a lieu lundi matin.</p></div>
+    <select id="rsel" aria-label="Choisir un rapport" hidden></select>
+  </div>
+  <div class="cols" id="rcols" hidden>
+    <div class="col c-obs"><h3><b id="n-obs">0</b>Obsolète</h3><ul id="l-obs"></ul></div>
+    <div class="col c-ver"><h3><b id="n-ver">0</b>À vérifier</h3><ul id="l-ver"></ul></div>
+    <div class="col"><h3><b id="n-rec">0</b>Recommandations</h3><ul id="l-rec"></ul></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div class="how">
+    <div><b>Chaque jour ouvré, le matin</b>Les nouveaux articles de lmffc.fr sont ajoutés au registre. Quand un contenu arrive à sa date de retrait, le Pôle Marque est prévenu par mail.</div>
+    <div><b>Chaque lundi</b>Un agent IA relit les articles et une partie des pages (tout le site en 4 semaines environ) et classe ce qui est obsolète ou à vérifier.</div>
+    <div><b>Rien n'est retiré automatiquement</b>Les retraits se font à la main dans WordPress. Cet outil ne modifie jamais le site lmffc.fr.</div>
+  </div>
+  <div class="foot">
+    <span id="upd"></span>
+    <span><button class="ghost mini" id="edit">Mode édition</button></span>
+  </div>
+  <div class="panel" id="login" hidden>
+    <form id="loginf" class="form" style="padding-top:0">
+      <label style="grid-column:1/-1">Jeton GitHub (réservé à la personne qui tient le registre)<input name="tok" type="password" autocomplete="off" required></label>
+      <div><button class="btn" type="submit">Activer</button> <button class="ghost" type="button" id="cancel">Annuler</button></div>
+    </form>
+    <p class="sub">Le jeton reste dans ce navigateur uniquement. Sans jeton valide, la page reste en lecture seule.</p>
+  </div>
+</div></footer>
+
+<script>
+{
+const OWNER='nicolascharin13-commits',REPO='lmffc-suivi-contenus',FILE='data/items.json',API='https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+FILE;
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>typeof u==='string'&&u.startsWith('https://')?u:'';
+const iso=d=>{const z=new Date(d);z.setMinutes(z.getMinutes()-z.getTimezoneOffset());return z.toISOString().slice(0,10)};
+const today=iso(new Date());
+const plus=(s,n)=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return iso(d)};
+const fr=s=>/^\d{4}-\d{2}-\d{2}/.test(s||'')?s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4):'';
+let doc={items:[]},reports=[],filter='all',token='',busy=false;
+try{token=localStorage.getItem('lmffc-tok')||''}catch(e){}
+
+function state(it){
+  if(it.status==='retire')return['gone','Retiré','s-gone'];
+  const r=it.removeOn||'';
+  if(!r)return['none','Sans date','s-none'];
+  if(r<today)return['late','En retard','s-late'];
+  if(r===today)return['late',"Aujourd'hui",'s-today'];
+  if(r<=plus(today,7))return['soon','Bientôt','s-soon'];
+  return['plan','Programmé','s-plan'];
+}
+function render(){
+  const items=doc.items||[],on=items.filter(i=>i.status!=='retire'),c={late:0,soon:0,none:0};
+  on.forEach(i=>{const s=state(i)[0];if(c[s]!==undefined)c[s]++});
+  $('#k-late').textContent=c.late;$('#k-soon').textContent=c.soon;$('#k-none').textContent=c.none;$('#k-all').textContent=on.length;
+  document.querySelectorAll('.kpi').forEach(b=>b.classList.toggle('on',b.dataset.f===filter));
+  document.querySelectorAll('.ed').forEach(e=>e.hidden=!token);
+  $('#edit').textContent=token?'Quitter le mode édition':'Mode édition';
+  $('#upd').textContent=doc.updated?'Registre mis à jour le '+fr(doc.updated):'';
+  const q=$('#q').value.trim().toLowerCase();
+  const list=items.filter(i=>{const s=state(i)[0];
+    if(filter==='gone')return s==='gone';if(s==='gone')return false;
+    if(filter!=='all'&&s!==filter)return false;return !q||String(i.title||'').toLowerCase().includes(q)})
+   .sort((a,b)=>{const ra=a.removeOn||'9999',rb=b.removeOn||'9999';return ra<rb?-1:ra>rb?1:String(b.published||'').localeCompare(String(a.published||''))});
+  if(!list.length){$('#rows').innerHTML='<tr><td colspan="5" class="empty">'+(items.length?'Aucun contenu dans ce filtre.':'Le registre est vide pour l\'instant.')+'</td></tr>';return}
+  const w=!!token;
+  $('#rows').innerHTML=list.map(i=>{
+    const [s,lab,cls]=state(i),u=safeUrl(i.url),id=esc(i.id);
+    const type=i.type==='page'?'Page':i.type==='autre'?'Autre':'Article';
+    const sug=(!i.removeOn&&i.suggestedRemoveOn&&s!=='gone')?'<div class="sugg">Date suggérée par l\'agent : '+esc(fr(i.suggestedRemoveOn))+(i.suggestionWhy?' · '+esc(i.suggestionWhy):'')+(w?' <button class="ghost mini" data-a="apply" data-id="'+id+'">Appliquer</button>':'')+'</div>':'';
+    const when=w&&s!=='gone'?'<input type="date" aria-label="Date de retrait" data-a="date" data-id="'+id+'" value="'+esc(i.removeOn||'')+'">':'<span class="big">'+(esc(fr(i.removeOn))||'—')+'</span>';
+    let acts='';
+    if(w){acts=s==='gone'?'<button class="ghost mini" data-a="back" data-id="'+id+'">Remettre en ligne</button>':'<button class="btn mini" data-a="gone" data-id="'+id+'">Marquer retiré</button>';
+      if(i.source==='manuel')acts+='<button class="ghost mini" data-a="del" data-id="'+id+'">Supprimer</button>'}
+    return '<tr><td><div class="t">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a>':esc(i.title))+'</div><div class="sub">'+type+(i.note?' · '+esc(i.note):'')+(s==='gone'&&i.removedOn?' · retiré le '+esc(fr(i.removedOn)):'')+'</div>'+sug+'</td>'
+      +'<td class="when">'+(esc(fr(i.published))||'—')+'</td><td>'+when+'</td><td><span class="tag '+cls+'">'+lab+'</span></td>'+(w?'<td><div class="acts">'+acts+'</div></td>':'')+'</tr>';
+  }).join('');
+}
+function renderReport(){
+  if(!reports.length)return;
+  const sel=$('#rsel');sel.hidden=reports.length<2;
+  const cur=reports.find(r=>r.date===sel.value)||reports[0];
+  sel.innerHTML=reports.map(r=>'<option value="'+esc(r.date)+'"'+(r===cur?' selected':'')+'>Contrôle du '+esc(fr(r.date))+'</option>').join('');
+  $('#rt').textContent='Contrôle du '+fr(cur.date);
+  $('#rs').textContent=(cur.summary||'')+(cur.scanned?' · '+cur.scanned+' contenus relus':'');
+  const li=a=>(Array.isArray(a)?a:[]).map(x=>{const u=safeUrl(x.url);return '<li><div class="t">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a>':esc(x.title))+'</div><div class="sub">'+esc(x.why)+'</div></li>'}).join('')||'<li class="sub">Rien à signaler.</li>';
+  $('#l-obs').innerHTML=li(cur.obsolete);$('#l-ver').innerHTML=li(cur.verify);
+  $('#l-rec').innerHTML=(Array.isArray(cur.reco)?cur.reco:[]).map(t=>'<li>'+esc(t)+'</li>').join('')||'<li class="sub">Aucune.</li>';
+  $('#n-obs').textContent=(cur.obsolete||[]).length;$('#n-ver').textContent=(cur.verify||[]).length;$('#n-rec').textContent=(cur.reco||[]).length;
+  $('#rcols').hidden=false;
+}
+const say=(t,err)=>{const m=$('#msg');m.textContent=t||'';m.className='msg'+(err?' err':'')};
+const b64e=s=>{const b=new TextEncoder().encode(s);let r='';for(let i=0;i<b.length;i+=8192)r+=String.fromCharCode.apply(null,b.subarray(i,i+8192));return btoa(r)};
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+const hdr=()=>({Authorization:'Bearer '+token,Accept:'application/vnd.github+json'});
+async function pull(){const r=await fetch(API+'?ref=main&t='+Date.now(),{headers:hdr(),cache:'no-store'});if(!r.ok)throw r.status;const j=await r.json();return{data:JSON.parse(b64d(j.content)),sha:j.sha}}
+async function change(fn,label){
+  if(busy)return;busy=true;document.querySelectorAll('[data-a],#addf button').forEach(b=>b.disabled=true);say('Enregistrement…');
+  try{
+    for(let n=0;n<2;n++){
+      const {data,sha}=await pull();fn(data);data.updated=today;
+      const r=await fetch(API,{method:'PUT',headers:hdr(),body:JSON.stringify({message:label,content:b64e(JSON.stringify(data,null,1)+'\n'),sha,branch:'main'})});
+      if(r.ok){doc=data;say('Enregistré. Visible par tous d\'ici une à deux minutes.');break}
+      if((r.status===409||r.status===422)&&n===0)continue;
+      throw r.status;
+    }
+  }catch(e){say(e===401||e===403?'Jeton refusé ou sans droit d\'écriture sur le dépôt.':'Enregistrement impossible ('+e+'). Réessaie dans un moment.',true)}
+  busy=false;render();
+}
+const byId=(d,id)=>(d.items||[]).find(i=>i.id===id);
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.a!=='date')return;const id=t.dataset.id,v=t.value||'',it=byId(doc,id);if(!it||(it.removeOn||'')===v)return;
+  change(d=>{const x=byId(d,id);if(x){x.removeOn=v;x.notified=''}},'Date de retrait : '+(it.title||id).slice(0,60))});
+document.addEventListener('click',e=>{
+  const k=e.target.closest('.kpi');if(k){filter=k.dataset.f;$('#f').value=filter;render();return}
+  const b=e.target.closest('button[data-a]');if(!b)return;const id=b.dataset.id,it=byId(doc,id);if(!it)return;const a=b.dataset.a,tt=(it.title||id).slice(0,60);
+  if(a==='gone')change(d=>{const x=byId(d,id);if(x){x.status='retire';x.removedOn=today}},'Retiré : '+tt);
+  if(a==='back')change(d=>{const x=byId(d,id);if(x){x.status='en_ligne';x.removedOn=''}},'Remis en ligne : '+tt);
+  if(a==='apply')change(d=>{const x=byId(d,id);if(x&&x.suggestedRemoveOn){x.removeOn=x.suggestedRemoveOn;x.notified=''}},'Date suggérée appliquée : '+tt);
+  if(a==='del'){if(!b.dataset.c){b.dataset.c='1';b.textContent='Confirmer';return}change(d=>{d.items=d.items.filter(x=>x.id!==id)},'Supprimé du registre : '+tt)}
+});
+$('#q').addEventListener('input',render);
+$('#f').addEventListener('change',e=>{filter=e.target.value;render()});
+$('#rsel').addEventListener('change',renderReport);
+$('#addf').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target),url=String(f.get('url')||'').trim();
+  if(!url.startsWith('https://')){say("L'adresse doit commencer par https://",true);return}
+  const it={id:'m-'+Date.now().toString(36),title:String(f.get('title')).trim(),url,type:String(f.get('type')),published:'',removeOn:String(f.get('removeOn')||''),status:'en_ligne',removedOn:'',note:String(f.get('note')||'').trim(),source:'manuel',notified:'',suggestedRemoveOn:'',suggestionWhy:''};
+  change(d=>{d.items=d.items||[];d.items.push(it)},'Ajout : '+it.title.slice(0,60)).then(()=>e.target.reset());
+});
+$('#edit').addEventListener('click',()=>{if(token){token='';try{localStorage.removeItem('lmffc-tok')}catch(e){}say('');render()}else{$('#login').hidden=false;$('#loginf input').focus()}});
+$('#cancel').addEventListener('click',()=>{$('#login').hidden=true});
+$('#loginf').addEventListener('submit',async e=>{
+  e.preventDefault();const t=new FormData(e.target).get('tok').trim();if(!t)return;token=t;
+  try{const {data}=await pull();doc=data;try{localStorage.setItem('lmffc-tok',t)}catch(_){}$('#login').hidden=true;e.target.reset();say('Mode édition actif.')}
+  catch(err){token='';say(err===401||err===404?'Jeton refusé : vérifie qu\'il donne accès en écriture à ce dépôt.':'Connexion à GitHub impossible.',true)}
+  render();
+});
+(async()=>{
+  try{
+    if(token){try{doc=(await pull()).data}catch(e){token='';doc=await (await fetch(FILE+'?t='+Date.now(),{cache:'no-store'})).json()}}
+    else doc=await (await fetch(FILE+'?t='+Date.now(),{cache:'no-store'})).json();
+  }catch(e){$('#rows').innerHTML='<tr><td colspan="5" class="empty">Registre indisponible pour l\'instant.</td></tr>';return}
+  render();
+  try{reports=((await (await fetch('data/reports.json?t='+Date.now(),{cache:'no-store'})).json()).reports||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));renderReport()}catch(e){}
+})();
+}
+</script>
+</body>
+</html>
