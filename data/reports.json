@@ -2,6 +2,177 @@
  "reports": [
   {
    "date": "2026-12-01",
+   "summary": "Passage de test : 40 contenus relus (15 articles, pages 25 à 49 du sitemap), 1 obsolète (« Les aides à l'emploi », échéances 2024) et 30 à vérifier, dont 2 mobiles et 2 mails nominatifs visibles.",
+   "scanned": 40,
+   "obsolete": [
+    {
+     "title": "Les aides à l'emploi",
+     "url": "https://lmffc.fr/gestion-financiere/les-ressources-financieres/les-aides-a-lemploi/",
+     "why": "Échéances passées : « Le contrat doit être signé avant le 31 décembre 2024 », emplois francs « entre le 15 octobre 2020 et le 31 décembre 2024 », et « avant le XX juin 2024 (date à venir prochainement) »."
+    }
+   ],
+   "verify": [
+    {
+     "title": "Trophées Fondaction : inscriptions en cours !",
+     "url": "https://lmffc.fr/2026/11/03/trophee-philippe-seguin-2027/",
+     "why": "Échéance dans 6 jours : « Dépôt des candidatures du 22 septembre 2026 au 7 décembre 2026 » (déjà signalé le 01/12)."
+    },
+    {
+     "title": "Toutes Foot 2027 : la 5e édition est lancée",
+     "url": "https://lmffc.fr/2026/10/30/toutes-foot-2027/",
+     "why": "Échéance dans 14 jours : « avant le 15 décembre 2026 » pour déclarer l'engagement sur Footclubs (déjà signalé le 01/12)."
+    },
+    {
+     "title": "Appel à candidatures ouvert (Tournois Engagés 2026-2027)",
+     "url": "https://lmffc.fr/2026/11/30/tournois-engages-appel-candidatures-2026-2027/",
+     "why": "Échéance dans 15 jours : « jusqu'au mercredi 16 décembre 2026 pour candidater » (déjà signalé le 01/12)."
+    },
+    {
+     "title": "Téléthon Foot 2026 : mobilisons-nous pour dribler les maladies rares",
+     "url": "https://lmffc.fr/2026/11/10/telethonfoot-2026-mobilisons-nous/",
+     "why": "Le bouton « Je m'inscris au webinaire » renvoie au webinaire passé du « jeudi 12 novembre 2026 » (déjà signalé le 01/12)."
+    },
+    {
+     "title": "Championnat Futnet : inscriptions ouvertes !",
+     "url": "https://lmffc.fr/2026/11/03/championnat-futnet-inscriptions-ouvertes/",
+     "why": "Journées du « 31 octobre 2026 » et du « 28 novembre 2026 (lieu à fixer) » passées, aucune date de clôture des inscriptions (déjà signalé le 01/12)."
+    },
+    {
+     "title": "TOUCHEZ 300€ POUR ECONeauMISER ! (HydroMatch)",
+     "url": "https://lmffc.fr/2026/11/23/hydromatch/",
+     "why": "Mobile (06) affiché deux fois et adresse gmail en « Contact & Assistance », lien youtu.be, et « 300€ » conditionnés à l'étape 6 malgré « UNE ACTION FINANCÉE À 100% » (déjà signalé le 01/12)."
+    },
+    {
+     "title": "Nouvelle formation « CRAV » : ouverture des inscriptions",
+     "url": "https://lmffc.fr/2026/11/12/formation-crav/",
+     "why": "« 972 € TTC » et dates (« lundi 25 janvier ») sans année ; « 8 jours de formation » annoncés pour 1 + 3 + 3 + 2 jours (déjà signalé le 01/12)."
+    },
+    {
+     "title": "FFF : aide au carburant pour les clubs !",
+     "url": "https://lmffc.fr/2026/10/30/aide-au-carburant-pour-les-clubs/",
+     "why": "Barème « aide de 100€ » à « 500€ » et « Réuni le jeudi 15 octobre » sans année dans le texte (déjà signalé le 01/12)."
+    },
+    {
+     "title": "Soutiens ton club : financez vos projets grâce au mécénat",
+     "url": "https://lmffc.fr/2026/10/30/soutiens-ton-club/",
+     "why": "Taux « 66 % » et « 60 % » et frais « 5 % » / « 10 % » sans année ; « Né pendant la crise sanitaire » (déjà signalé le 01/12)."
+    },
+    {
+     "title": "Le référent en arbitrage",
+     "url": "https://lmffc.fr/gestion-sportive/larbitrage/le-referent-en-arbitrage/",
+     "why": "Un mobile (07) nominatif visible dans « Contact utile » ; « Des formations dédiées … vont être proposées » sans date (lastmod 2020-10-26)."
+    },
+    {
+     "title": "Les Groupements Employeurs",
+     "url": "https://lmffc.fr/gestion-administrative/lassociation/le-groupement-employeur/",
+     "why": "Un mobile (06) d'une personne nommée visible dans « Pour toute information » ; lastmod 2022-11-29 sans date dans le texte."
+    },
+    {
+     "title": "Formation en ligne : Le référent en arbitrage",
+     "url": "https://lmffc.fr/formation-en-ligne-le-referent-en-arbitrage/",
+     "why": "Le bloc « Je m'identifie » affiche « Erreur : Formulaire de contact non trouvé ! » ; lastmod 2020-10-26 sans date dans le texte."
+    },
+    {
+     "title": "Parcours de Formations : Etre contacté",
+     "url": "https://lmffc.fr/parcours-de-formations-etre-contacte/",
+     "why": "La page n'affiche que « Erreur : Formulaire de contact non trouvé ! » ; lastmod 2024-06-25 sans date."
+    },
+    {
+     "title": "Recevoir une formation dans mon club",
+     "url": "https://lmffc.fr/dirigeant-recevoir-une-formation-dans-mon-club-je-minscris/",
+     "why": "« Erreur : Formulaire de contact non trouvé ! » à la place du formulaire d'inscription annoncé ; lastmod 2024-06-25 sans date."
+    },
+    {
+     "title": "Les Labels",
+     "url": "https://lmffc.fr/gestion-sportive/la-direction-technique/les-labels/",
+     "why": "« La date limite de dépôt de candidature sur FOOTCLUBS est fixée au 31 décembre » sans année, soit dans 30 jours si elle vaut pour 2026."
+    },
+    {
+     "title": "Mon club employeur",
+     "url": "https://lmffc.fr/gestion-administrative/lassociation/mon-club-employeur/",
+     "why": "Barèmes sans année (« 3,9 € par heure de stage », « 55 % du SMIC »), guide lié « clubs_20_21 » et section Service civique « Contenu à venir… »."
+    },
+    {
+     "title": "Formations à distance",
+     "url": "https://lmffc.fr/formations-a-distance/",
+     "why": "Le lien « Le Guide des Formations » pointe vers « LMF-Catalogue-2021-2022 » ; l'intro annonce des visioconférences, seules des formations e-learning sont listées."
+    },
+    {
+     "title": "Bonjour arbitre",
+     "url": "https://lmffc.fr/bonjour-arbitre/",
+     "why": "Une carte « Nous avons sélectionné pour vous » renvoie à un contenu « concernant la saison 2019/2020 » ; lastmod 2021-06-16."
+    },
+    {
+     "title": "Bonjour Joueur",
+     "url": "https://lmffc.fr/bonjour-joueur/",
+     "why": "Une carte renvoie à un contenu « concernant la saison 2019/2020 » ; lastmod 2021-06-16."
+    },
+    {
+     "title": "Organiser un tournoi Efoot",
+     "url": "https://lmffc.fr/gestion-evenementielle/les-evenements-du-club/organiser-un-tournoi-efoot/",
+     "why": "Le texte part du « premier confinement en mars 2020 » et cite « FIFA20 » et « FIFA 21 » ; lastmod 2021-10-29."
+    },
+    {
+     "title": "La buvette",
+     "url": "https://lmffc.fr/gestion-financiere/les-ressources-financieres/la-buvette/",
+     "why": "Montants sans année : « amende de 3 750 € » et « seuil des 72 000 € annuels » ; lastmod 2021-09-30."
+    },
+    {
+     "title": "Don, mécénat, parrainage",
+     "url": "https://lmffc.fr/gestion-financiere/les-ressources-financieres/don-mecenat-parrainage/",
+     "why": "Taux sans année : « 66 % du montant des dons », « 60 %, dans la limite de 0,5 % » ; lastmod 2021-11-25."
+    },
+    {
+     "title": "Engagements en compétition et Désidérata",
+     "url": "https://lmffc.fr/gestion-sportive/les-competitions/engagements-en-competition-et-desideratas/",
+     "why": "Lastmod 2021-01-25 sans date ; conseille « Google ou Internet Explorer 11 » et parle d'un « nouveau module » non daté."
+    },
+    {
+     "title": "Obligations des clubs engagés en Ligue",
+     "url": "https://lmffc.fr/gestion-sportive/les-competitions/obligations-des-clubs-engages-en-ligue/",
+     "why": "Lastmod 2023-09-08 sans date ; sections Séniors, Jeune et Féminin sans texte visible (une seule image)."
+    },
+    {
+     "title": "Les évènements du club",
+     "url": "https://lmffc.fr/gestion-evenementielle/les-evenements-du-club/",
+     "why": "Lastmod 2021-06-09, aucune date dans le texte (sommaire de 2 cartes)."
+    },
+    {
+     "title": "La Communication du club",
+     "url": "https://lmffc.fr/gestion-evenementielle/la-communication-du-club/",
+     "why": "Lastmod 2021-06-09, aucune date dans le texte (sommaire de 2 cartes)."
+    },
+    {
+     "title": "Bonjour Membre du bureau",
+     "url": "https://lmffc.fr/bonjour-membre-du-bureau/",
+     "why": "Lastmod 2021-06-16, aucune date dans le texte (5 cartes)."
+    },
+    {
+     "title": "Réaliser une affiche",
+     "url": "https://lmffc.fr/gestion-evenementielle/la-communication-du-club/realiser-une-affiche/",
+     "why": "Lastmod 2021-06-16 sans date ; formats de visuels non datés (« 1080 x 1080 pixels ») et deux liens externes en http."
+    },
+    {
+     "title": "Gestion évent / Com",
+     "url": "https://lmffc.fr/gestion-evenementielle/",
+     "why": "Lastmod 2021-10-18, aucune date dans le texte (sommaire de 3 blocs)."
+    },
+    {
+     "title": "RSO et bénévolat",
+     "url": "https://lmffc.fr/gestion-administrative/le-benevolat/",
+     "why": "Lastmod 2022-10-27, aucune date dans le texte (sommaire de 4 cartes)."
+    }
+   ],
+   "reco": [
+    "Retirer les coordonnées individuelles relevées cette semaine : mobile (07) sur « Le référent en arbitrage », mobile (06) sur « Les Groupements Employeurs », 2 mails nominatifs sur « Les aides à l'emploi » ; renvoyer vers les adresses générales des pôles.",
+    "Trois parcours d'inscription affichent « Erreur : Formulaire de contact non trouvé ! » (Formation en ligne référent arbitrage, Parcours de formations, Recevoir une formation dans mon club) : réparer le formulaire ou mettre un lien direct vers l'inscription.",
+    "Réécrire « Les aides à l'emploi » (échéances 2024 et « XX juin 2024 » non renseigné) et « Mon club employeur » (guide 2020-2021, Service civique « Contenu à venir… ») avec le Pôle concerné : [à renseigner] dispositifs 2026-2027.",
+    "Faire confirmer par la Direction technique l'année de la date limite Labels « au 31 décembre » et l'écrire sur la page avant le 31/12.",
+    "Remplacer les renvois périmés : catalogue « 2021-2022 » sur « Formations à distance » et cartes « saison 2019/2020 » sur « Bonjour arbitre » et « Bonjour Joueur »."
+   ]
+  },
+  {
+   "date": "2026-12-01",
    "summary": "Premier contrôle : 50 contenus relus, 6 obsolètes (Covid, saisons 2020-2021 et 2024/2025, sessions de juin 2024, page de test) et 33 à vérifier, dont des mobiles personnels sur « Présentation IR2F ».",
    "scanned": 50,
    "obsolete": [
