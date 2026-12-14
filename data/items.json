@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-14",
  "items": [
   {
    "id": "wp-10783",
@@ -73,8 +73,8 @@
    "type": "article",
    "published": "2026-11-10",
    "removeOn": "2026-12-06",
-   "status": "en_ligne",
-   "removedOn": "",
+   "status": "retire",
+   "removedOn": "2026-12-14",
    "note": "",
    "source": "api",
    "notified": "",
