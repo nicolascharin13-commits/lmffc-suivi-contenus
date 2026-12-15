@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "id": "wp-10783",
@@ -237,6 +237,21 @@
    "removedOn": "",
    "note": "",
    "source": "api",
+   "notified": "",
+   "suggestedRemoveOn": "",
+   "suggestionWhy": ""
+  },
+  {
+   "id": "m-mxovd0xj",
+   "title": "Appel à candidature - Tournois Clairefontaine",
+   "url": "https://lmffc.fr/2026/12/15/appel-a-candidature-tournois-clairefontaine/",
+   "type": "article",
+   "published": "",
+   "removeOn": "2027-01-05",
+   "status": "en_ligne",
+   "removedOn": "",
+   "note": "fin appel",
+   "source": "manuel",
    "notified": "",
    "suggestedRemoveOn": "",
    "suggestionWhy": ""
